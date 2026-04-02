@@ -1,0 +1,92 @@
+[
+  {
+    "studentId": "S001",
+    "name": "Rahim Ahmed",
+    "marks": {
+      "physics": 85,
+      "chemistry": 78,
+      "math": 92
+    }
+  },
+  {
+    "studentId": "S002",
+    "name": "Karim Hasan",
+    "marks": {
+      "physics": 76,
+      "chemistry": 88,
+      "math": 81
+    }
+  },
+  {
+    "studentId": "S003",
+    "name": "Nusrat Jahan",
+    "marks": {
+      "physics": 90,
+      "chemistry": 84,
+      "math": 87
+    }
+  },
+  {
+    "studentId": "S004",
+    "name": "Siam Hossain",
+    "marks": {
+      "physics": 68,
+      "chemistry": 72,
+      "math": 75
+    }
+  },
+  {
+    "studentId": "S005",
+    "name": "Tania Akter",
+    "marks": {
+      "physics": 95,
+      "chemistry": 91,
+      "math": 94
+    }
+  },
+  {
+    "studentId": "S006",
+    "name": "Fahim Rahman",
+    "marks": {
+      "physics": 82,
+      "chemistry": 79,
+      "math": 85
+    }
+  },
+  {
+    "studentId": "S007",
+    "name": "Mehedi Hasan",
+    "marks": {
+      "physics": 74,
+      "chemistry": 69,
+      "math": 80
+    }
+  },
+  {
+    "studentId": "S008",
+    "name": "Jannat Islam",
+    "marks": {
+      "physics": 88,
+      "chemistry": 86,
+      "math": 90
+    }
+  },
+  {
+    "studentId": "S009",
+    "name": "Arif Khan",
+    "marks": {
+      "physics": 79,
+      "chemistry": 83,
+      "math": 77
+    }
+  },
+  {
+    "studentId": "S010",
+    "name": "Sumaiya Rahman",
+    "marks": {
+      "physics": 92,
+      "chemistry": 89,
+      "math": 93
+    }
+  }
+]

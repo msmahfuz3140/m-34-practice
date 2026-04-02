@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Starter",
+    "price": 999,
+    "duration": "per month",
+    "description": "Ideal for beginners starting their fitness journey.",
+    "popular": false,
+    "features": [
+      "Gym access (6 AM - 6 PM)",
+      "Cardio equipment",
+      "Locker facility",
+      "Free WiFi",
+      "Basic trainer support"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Pro",
+    "price": 1499,
+    "duration": "per month",
+    "description": "Perfect for consistent training and fitness improvement.",
+    "popular": true,
+    "features": [
+      "Full day gym access",
+      "All equipment access",
+      "Workout guidance",
+      "Group fitness classes",
+      "Locker & shower"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Elite",
+    "price": 2499,
+    "duration": "per month",
+    "description": "Complete fitness and transformation experience.",
+    "popular": false,
+    "features": [
+      "24/7 gym access",
+      "Personal trainer",
+      "Custom diet plan",
+      "Progress tracking",
+      "Yoga & Zumba sessions"
+    ]
+  }
+]
